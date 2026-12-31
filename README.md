@@ -1,8 +1,12 @@
-# Triton Learning Notes
+# CUDA Learning Notes
 
-## Structure
-- `examples/` - Triton code examples and exercises
+This repository contains CUDA C++ kernel exercises and a PyTorch distributed communication example.
 
-## Resources
-- [Triton Official Docs](https://triton-lang.org/)
-- [Triton GitHub](https://github.com/triton-lang/triton)
+| File | Topic |
+| --- | --- |
+| [transpose.cu](transpose.cu) | Matrix transpose with shared memory |
+| [RMSNorm.cu](RMSNorm.cu) | RMS normalization and warp reductions |
+| [BatchNorm.cu](BatchNorm.cu) | Batch normalization |
+| [gemm_v1.cu](gemm_v1.cu) | Tiled matrix multiplication |
+| [gemm_v2.cu](gemm_v2.cu) | Register tiling and vectorized memory access |
+| [Alltoall.py](Alltoall.py) | PyTorch all-to-all communication |
