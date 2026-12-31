@@ -1,6 +1,6 @@
 # CUDA Learning Notes
 
-This repository contains CUDA C++ kernel exercises and a PyTorch distributed communication example.
+This repository contains CUDA C++ kernel exercises.
 
 | File | Topic |
 | --- | --- |
@@ -9,4 +9,3 @@ This repository contains CUDA C++ kernel exercises and a PyTorch distributed com
 | [BatchNorm.cu](BatchNorm.cu) | Batch normalization |
 | [gemm_v1.cu](gemm_v1.cu) | Tiled matrix multiplication |
 | [gemm_v2.cu](gemm_v2.cu) | Register tiling and vectorized memory access |
-| [Alltoall.py](Alltoall.py) | PyTorch all-to-all communication |
